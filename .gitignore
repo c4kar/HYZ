@@ -1,0 +1,7 @@
+veri_seti/
+github_repo/
+*.pt
+*.onnx
+*.engine
+__pycache__/
+.venv/
