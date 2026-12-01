@@ -32,11 +32,10 @@ HYZ/
 │   │   ├── 30_KRİTİK_TASARIM_RAPORU_T-KOD_SOFTWARE_...pdf
 │   │   ├── 33_KRİTİK_TASARIM_RAPORU_EFLATUN_AI_...pdf
 │   │   ├── 34_KRİTİK_TASARIM_RAPORU_Minik_Şef_...pdf
-│   │   └── ... (Toplam 34 adet PDF rapor)
-│   │
-│   ├── gecmis_yil_raporlari_md/           # pdf2md ile dönüştürülmüş 34 Geçmiş Yıl Raporu (.md)
-│   │   ├── 01_KRİTİK_TASARIM_RAPORU_Glieser_...md
-│   │   └── ... (34 adet takım raporunun tam metin Markdown formatı)
+│   │   ├── ... (Toplam 34 adet PDF rapor)
+│   │   └── gecmis_yil_raporlari_md/       # pdf2md ile dönüştürülmüş 34 Geçmiş Yıl Raporu (.md)
+│   │       ├── 01_KRİTİK_TASARIM_RAPORU_Glieser_...md
+│   │       └── ... (34 adet takım raporunun tam metin Markdown formatı)
 │   │
 │   ├── markdown_dokumanlar/               # pdf2md ile dönüştürülmüş Şartname ve Kılavuzlar (.md)
 │   │   ├── 2026_Genel_Sartname.md
@@ -101,3 +100,20 @@ HYZ/
 - **Resmi TEKNOFEST Sayfası:** https://teknofest.org/tr/yarismalar/havacilikta-yapay-zeka-yarismasi/
 - **Resmi GitHub Deposu:** https://github.com/TEKNOFEST-YARISMALAR/havacilikta-yapay-zeka-yarismasi
 - **Resmi Google Drive Veri Arşivi:** https://drive.google.com/drive/folders/18_VqLBbyTubVSWAXG_CgmuJWGCx0mcBd
+
+---
+
+## 🚀 Kurulum (Klonlama Sonrası)
+
+Büyük dosyalar ve dış depolar `.gitignore` ile hariç tutulmuştur. Repoyu klonladıktan sonra:
+
+1. **Resmi yarışma arayüzü ve kalibrasyon dosyalarını çekin:**
+   ```bash
+   git clone https://github.com/TEKNOFEST-YARISMALAR/havacilikta-yapay-zeka-yarismasi github_repo
+   ```
+2. **Örnek videoları ve veri setlerini indirin:**
+   - Yukarıdaki [Resmi Google Drive Veri Arşivi](https://drive.google.com/drive/folders/18_VqLBbyTubVSWAXG_CgmuJWGCx0mcBd) bağlantısından dosyaları indirip `veri_seti/` klasörüne yerleştirin.
+3. **Yapay Zeka Ajanları İçin Bağlam:**
+   - Proje kuralları ve ajan yönlendirmeleri: `AGENTS.md` (ve `CLAUDE.md`)
+   - Alan sözlüğü ve şartname değişmezleri: `CONTEXT.md`
+   - Mimari kararlar: `docs/adr/`
